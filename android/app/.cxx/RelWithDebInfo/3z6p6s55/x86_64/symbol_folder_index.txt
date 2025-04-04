@@ -1,0 +1,1 @@
+C:\Home\flutter_projects\expense_tracker\build\app\intermediates\cxx\RelWithDebInfo\3z6p6s55\obj\x86_64

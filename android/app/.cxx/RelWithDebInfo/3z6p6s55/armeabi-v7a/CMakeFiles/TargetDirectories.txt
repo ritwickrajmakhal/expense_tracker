@@ -1,0 +1,2 @@
+C:/Home/flutter_projects/expense_tracker/android/app/.cxx/RelWithDebInfo/3z6p6s55/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Home/flutter_projects/expense_tracker/android/app/.cxx/RelWithDebInfo/3z6p6s55/armeabi-v7a/CMakeFiles/rebuild_cache.dir
