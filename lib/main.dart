@@ -19,7 +19,7 @@ void main() {
       MaterialApp(
         darkTheme: ThemeData.dark().copyWith(
           colorScheme: kDarkColorScheme,
-          cardTheme: CardTheme().copyWith(
+          cardTheme: CardThemeData().copyWith(
             color: kDarkColorScheme.secondaryContainer,
             margin: EdgeInsets.symmetric(
               horizontal: 16,
@@ -49,7 +49,7 @@ void main() {
             backgroundColor: kColorScheme.onPrimaryContainer,
             foregroundColor: kColorScheme.primaryContainer,
           ),
-          cardTheme: CardTheme().copyWith(
+          cardTheme: CardThemeData().copyWith(
             color: kColorScheme.secondaryContainer,
             margin: EdgeInsets.symmetric(
               horizontal: 16,
